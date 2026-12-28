@@ -5,10 +5,27 @@
     "instagram_url":  "https://instagram.com/achadosdaguid",
     "whatsapp_ativo":  false,
     "whatsapp_url":  "",
-    "atualizado_em":  "2026-12-28T19:47:49.2810262-03:00",
-    "atualizado_em_br":  "28/12/2026 as 19:47",
-    "total":  21,
+    "atualizado_em":  "2026-12-28T20:00:51.6246792-03:00",
+    "atualizado_em_br":  "28/12/2026 as 20:00",
+    "total":  22,
     "ofertas":  [
+                    {
+                        "numero":  40,
+                        "codigo":  "#40",
+                        "itemid":  "22898707592",
+                        "title":  "Garrafa Térmica 891ml Inox com Canudo Portátil Sem BPA para Carro, Escritório, Academia e Passeio Design Moderno",
+                        "platform":  "Shopee",
+                        "category":  "Home \u0026 Living",
+                        "price":  234,
+                        "sale_price":  79.99,
+                        "discount_percentage":  66,
+                        "item_rating":  4.97,
+                        "affiliate_link":  "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1543737245%2F22898707592\u0026affiliate_id=18312290418\u0026sub_id=achadosdaguid",
+                        "image_link":  "https://cf.shopee.com.br/file/br-11134207-820lm-mvzhftpjzsw061",
+                        "sent_at":  "2026-12-28T20:00:11.2416959-03:00",
+                        "publicado_em_br":  "28/12/2026 as 20:00",
+                        "publicado_hora":  "20:00"
+                    },
                     {
                         "numero":  39,
                         "codigo":  "#39",
@@ -265,23 +282,6 @@
                         "publicado_hora":  "22:00"
                     },
                     {
-                        "numero":  24,
-                        "codigo":  "#24",
-                        "itemid":  "6985490261",
-                        "title":  "Panela Antiaderente 24 cm Caçarola Avulsa Teflon Com Tampa De Vidro",
-                        "platform":  "Shopee",
-                        "category":  "Home \u0026 Living",
-                        "price":  85.9,
-                        "sale_price":  49.6,
-                        "discount_percentage":  42,
-                        "item_rating":  4.86,
-                        "affiliate_link":  "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F379103154%2F6985490261\u0026affiliate_id=18312290418\u0026sub_id=achadosdaguid",
-                        "image_link":  "https://cf.shopee.com.br/file/12953292bc03a89943c1742839d489c7",
-                        "sent_at":  "2026-12-26T20:00:20.1712182-03:00",
-                        "publicado_em_br":  "26/12/2026 as 20:00",
-                        "publicado_hora":  "20:00"
-                    },
-                    {
                         "numero":  13,
                         "codigo":  "#13",
                         "itemid":  "AMZ-SODASTREAM-GAIA-PRETA",
@@ -365,6 +365,23 @@
                         "sent_at":  "2026-12-24T12:00:07.5428635-03:00",
                         "publicado_em_br":  "24/12/2026 as 12:00",
                         "publicado_hora":  "12:00"
+                    },
+                    {
+                        "numero":  3,
+                        "codigo":  "#3",
+                        "itemid":  "23198811612",
+                        "title":  "Garrafa Térmica Café 500ml Inox Quente e Frio Sem BPA Ideal para Escritório, Viagem e Carro Canudo Incluso",
+                        "platform":  "Shopee",
+                        "category":  "Home \u0026 Living",
+                        "price":  156,
+                        "sale_price":  38.99,
+                        "discount_percentage":  75,
+                        "item_rating":  4.94,
+                        "affiliate_link":  "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1543737245%2F23198811612\u0026affiliate_id=18312290418\u0026sub_id=achadosdaguid",
+                        "image_link":  "https://cf.shopee.com.br/file/br-11134207-820md-mvy0j2yts9hd61",
+                        "sent_at":  "2026-12-24T05:34:54.7293677-03:00",
+                        "publicado_em_br":  "24/12/2026 as 05:34",
+                        "publicado_hora":  "05:34"
                     }
                 ]
 }
