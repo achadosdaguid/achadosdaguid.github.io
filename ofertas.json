@@ -5,8 +5,8 @@
     "instagram_url":  "https://instagram.com/achadosdaguid",
     "whatsapp_ativo":  false,
     "whatsapp_url":  "",
-    "atualizado_em":  "2026-12-28T20:00:51.6246792-03:00",
-    "atualizado_em_br":  "28/12/2026 as 20:00",
+    "atualizado_em":  "2026-12-28T21:46:03.4770844-03:00",
+    "atualizado_em_br":  "28/12/2026 as 21:46",
     "total":  22,
     "ofertas":  [
                     {
@@ -24,7 +24,8 @@
                         "image_link":  "https://cf.shopee.com.br/file/br-11134207-820lm-mvzhftpjzsw061",
                         "sent_at":  "2026-12-28T20:00:11.2416959-03:00",
                         "publicado_em_br":  "28/12/2026 as 20:00",
-                        "publicado_hora":  "20:00"
+                        "publicado_hora":  "20:00",
+                        "ig_story_id":  null
                     },
                     {
                         "numero":  39,
@@ -41,7 +42,8 @@
                         "image_link":  "https://cf.shopee.com.br/file/sg-11134201-825az-mw79g6bpchdy4b",
                         "sent_at":  "2026-12-28T18:00:29.7929848-03:00",
                         "publicado_em_br":  "28/12/2026 as 18:00",
-                        "publicado_hora":  "18:00"
+                        "publicado_hora":  "18:00",
+                        "ig_story_id":  null
                     },
                     {
                         "numero":  38,
@@ -58,7 +60,8 @@
                         "image_link":  "https://cf.shopee.com.br/file/sg-11134201-7rd5q-lweavba0sbf5b0",
                         "sent_at":  "2026-12-28T16:00:17.8379531-03:00",
                         "publicado_em_br":  "28/12/2026 as 16:00",
-                        "publicado_hora":  "16:00"
+                        "publicado_hora":  "16:00",
+                        "ig_story_id":  null
                     },
                     {
                         "numero":  37,
@@ -75,7 +78,8 @@
                         "image_link":  "https://cf.shopee.com.br/file/br-11134207-820l7-murmsjczfmrk2e",
                         "sent_at":  "2026-12-28T14:00:18.2559371-03:00",
                         "publicado_em_br":  "28/12/2026 as 14:00",
-                        "publicado_hora":  "14:00"
+                        "publicado_hora":  "14:00",
+                        "ig_story_id":  null
                     },
                     {
                         "numero":  36,
@@ -92,7 +96,8 @@
                         "image_link":  "https://cf.shopee.com.br/file/br-11134207-820mf-murfavpcxpmq49",
                         "sent_at":  "2026-12-28T12:00:15.2533941-03:00",
                         "publicado_em_br":  "28/12/2026 as 12:00",
-                        "publicado_hora":  "12:00"
+                        "publicado_hora":  "12:00",
+                        "ig_story_id":  null
                     },
                     {
                         "numero":  35,
@@ -109,7 +114,8 @@
                         "image_link":  "https://cf.shopee.com.br/file/br-11134207-820m8-mvl79m28icjn5d",
                         "sent_at":  "2026-12-28T10:00:19.5545486-03:00",
                         "publicado_em_br":  "28/12/2026 as 10:00",
-                        "publicado_hora":  "10:00"
+                        "publicado_hora":  "10:00",
+                        "ig_story_id":  null
                     },
                     {
                         "numero":  34,
@@ -126,7 +132,8 @@
                         "image_link":  "https://cf.shopee.com.br/file/br-11134207-820lc-mwpwgbh068ea3d",
                         "sent_at":  "2026-12-28T08:00:17.5660035-03:00",
                         "publicado_em_br":  "28/12/2026 as 08:00",
-                        "publicado_hora":  "08:00"
+                        "publicado_hora":  "08:00",
+                        "ig_story_id":  null
                     },
                     {
                         "numero":  33,
@@ -143,7 +150,8 @@
                         "image_link":  "https://cf.shopee.com.br/file/br-11134207-7r98o-malfncu0vc0f3a",
                         "sent_at":  "2026-12-27T22:00:29.9344912-03:00",
                         "publicado_em_br":  "27/12/2026 as 22:00",
-                        "publicado_hora":  "22:00"
+                        "publicado_hora":  "22:00",
+                        "ig_story_id":  null
                     },
                     {
                         "numero":  32,
@@ -160,7 +168,8 @@
                         "image_link":  "https://cf.shopee.com.br/file/br-11134207-820lm-mvy0j2yu23gh95",
                         "sent_at":  "2026-12-27T20:00:16.9096747-03:00",
                         "publicado_em_br":  "27/12/2026 as 20:00",
-                        "publicado_hora":  "20:00"
+                        "publicado_hora":  "20:00",
+                        "ig_story_id":  null
                     },
                     {
                         "numero":  31,
@@ -177,7 +186,8 @@
                         "image_link":  "https://cf.shopee.com.br/file/br-11134207-81zui-mkv31dcza6te94",
                         "sent_at":  "2026-12-27T18:00:14.6975821-03:00",
                         "publicado_em_br":  "27/12/2026 as 18:00",
-                        "publicado_hora":  "18:00"
+                        "publicado_hora":  "18:00",
+                        "ig_story_id":  null
                     },
                     {
                         "numero":  30,
@@ -194,7 +204,8 @@
                         "image_link":  "https://cf.shopee.com.br/file/sg-11134201-8259e-muwhbdhd4s1v8b",
                         "sent_at":  "2026-12-27T16:00:13.7473356-03:00",
                         "publicado_em_br":  "27/12/2026 as 16:00",
-                        "publicado_hora":  "16:00"
+                        "publicado_hora":  "16:00",
+                        "ig_story_id":  null
                     },
                     {
                         "numero":  29,
@@ -211,7 +222,8 @@
                         "image_link":  "https://cf.shopee.com.br/file/br-11134207-820m8-mvy3jainx7nla4",
                         "sent_at":  "2026-12-27T14:00:16.2000468-03:00",
                         "publicado_em_br":  "27/12/2026 as 14:00",
-                        "publicado_hora":  "14:00"
+                        "publicado_hora":  "14:00",
+                        "ig_story_id":  null
                     },
                     {
                         "numero":  28,
@@ -228,7 +240,8 @@
                         "image_link":  "https://cf.shopee.com.br/file/br-11134207-820ll-mszg6v9utf5x1b",
                         "sent_at":  "2026-12-27T12:00:17.0126329-03:00",
                         "publicado_em_br":  "27/12/2026 as 12:00",
-                        "publicado_hora":  "12:00"
+                        "publicado_hora":  "12:00",
+                        "ig_story_id":  null
                     },
                     {
                         "numero":  27,
@@ -245,7 +258,8 @@
                         "image_link":  "https://cf.shopee.com.br/file/sg-11134201-821f4-mgn7gut3553e33",
                         "sent_at":  "2026-12-27T10:00:23.6642389-03:00",
                         "publicado_em_br":  "27/12/2026 as 10:00",
-                        "publicado_hora":  "10:00"
+                        "publicado_hora":  "10:00",
+                        "ig_story_id":  null
                     },
                     {
                         "numero":  26,
@@ -262,7 +276,8 @@
                         "image_link":  "https://cf.shopee.com.br/file/sg-11134201-81zv9-miqy6fezlxjc2d",
                         "sent_at":  "2026-12-27T08:00:15.1128605-03:00",
                         "publicado_em_br":  "27/12/2026 as 08:00",
-                        "publicado_hora":  "08:00"
+                        "publicado_hora":  "08:00",
+                        "ig_story_id":  null
                     },
                     {
                         "numero":  25,
@@ -279,7 +294,8 @@
                         "image_link":  "https://cf.shopee.com.br/file/br-11134207-7r98o-lzrpg3hahs8xfc",
                         "sent_at":  "2026-12-26T22:00:19.4808786-03:00",
                         "publicado_em_br":  "26/12/2026 as 22:00",
-                        "publicado_hora":  "22:00"
+                        "publicado_hora":  "22:00",
+                        "ig_story_id":  null
                     },
                     {
                         "numero":  13,
@@ -296,7 +312,8 @@
                         "image_link":  "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71x2CCRx5fL._AC_SL1500_.jpg",
                         "sent_at":  "2026-12-25T14:00:10.9893768-03:00",
                         "publicado_em_br":  "25/12/2026 as 14:00",
-                        "publicado_hora":  "14:00"
+                        "publicado_hora":  "14:00",
+                        "ig_story_id":  null
                     },
                     {
                         "numero":  11,
@@ -313,7 +330,8 @@
                         "image_link":  "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51UZdhsKyXL._AC_SL1000_.jpg",
                         "sent_at":  "2026-12-25T10:00:12.6073748-03:00",
                         "publicado_em_br":  "25/12/2026 as 10:00",
-                        "publicado_hora":  "10:00"
+                        "publicado_hora":  "10:00",
+                        "ig_story_id":  null
                     },
                     {
                         "numero":  9,
@@ -330,7 +348,8 @@
                         "image_link":  "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61NJbm2a9tL._AC_SL1200_.jpg",
                         "sent_at":  "2026-12-24T22:00:08.2626535-03:00",
                         "publicado_em_br":  "24/12/2026 as 22:00",
-                        "publicado_hora":  "22:00"
+                        "publicado_hora":  "22:00",
+                        "ig_story_id":  null
                     },
                     {
                         "numero":  7,
@@ -347,7 +366,8 @@
                         "image_link":  "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61EyP4EPXEL._AC_SL1500_.jpg",
                         "sent_at":  "2026-12-24T16:00:07.4220412-03:00",
                         "publicado_em_br":  "24/12/2026 as 16:00",
-                        "publicado_hora":  "16:00"
+                        "publicado_hora":  "16:00",
+                        "ig_story_id":  null
                     },
                     {
                         "numero":  5,
@@ -364,7 +384,8 @@
                         "image_link":  "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71z-3rqPaUL._AC_SL1500_.jpg",
                         "sent_at":  "2026-12-24T12:00:07.5428635-03:00",
                         "publicado_em_br":  "24/12/2026 as 12:00",
-                        "publicado_hora":  "12:00"
+                        "publicado_hora":  "12:00",
+                        "ig_story_id":  null
                     },
                     {
                         "numero":  3,
@@ -381,7 +402,11 @@
                         "image_link":  "https://cf.shopee.com.br/file/br-11134207-820md-mvy0j2yts9hd61",
                         "sent_at":  "2026-12-24T05:34:54.7293677-03:00",
                         "publicado_em_br":  "24/12/2026 as 05:34",
-                        "publicado_hora":  "05:34"
+                        "publicado_hora":  "05:34",
+                        "ig_story_id":  null
                     }
-                ]
+                ],
+    "top5_recentes":  [
+
+                      ]
 }
