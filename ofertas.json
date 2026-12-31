@@ -5,10 +5,28 @@
     "instagram_url":  "https://instagram.com/achadosdaguid",
     "whatsapp_ativo":  false,
     "whatsapp_url":  "",
-    "atualizado_em":  "2026-12-31T08:00:55.4411848-03:00",
-    "atualizado_em_br":  "31/12/2026 as 08:00",
+    "atualizado_em":  "2026-12-31T10:01:04.8689638-03:00",
+    "atualizado_em_br":  "31/12/2026 as 10:01",
     "total":  14,
     "ofertas":  [
+                    {
+                        "numero":  57,
+                        "codigo":  "#57",
+                        "itemid":  "18098965334",
+                        "title":  "Painel Fundo Fotográfico Natal Cenário Loja De Brinquedos Em Tecido Sublimado para Foto",
+                        "platform":  "Shopee",
+                        "category":  "Cameras \u0026 Drones",
+                        "price":  139.9,
+                        "sale_price":  52.8,
+                        "discount_percentage":  62,
+                        "item_rating":  5,
+                        "affiliate_link":  "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F776725570%2F18098965334\u0026affiliate_id=18312290418\u0026sub_id=achadosdaguid",
+                        "image_link":  "https://cf.shopee.com.br/file/br-11134207-7r98q-llqbjg1toenfa0",
+                        "sent_at":  "2026-12-31T10:00:30.6804629-03:00",
+                        "publicado_em_br":  "31/12/2026 as 10:00",
+                        "publicado_hora":  "10:00",
+                        "ig_story_id":  "18124087274117019"
+                    },
                     {
                         "numero":  56,
                         "codigo":  "#56",
@@ -242,24 +260,6 @@
                         "publicado_em_br":  "29/12/2026 as 12:01",
                         "publicado_hora":  "12:01",
                         "ig_story_id":  "17976720249193195"
-                    },
-                    {
-                        "numero":  43,
-                        "codigo":  "#43",
-                        "itemid":  "58260929980",
-                        "title":  "ANTUVI Digital Biometric Electronic Lock With Camera+Wi-Fi Tuya Fechadura Eletrônica 5 Modos Abertura",
-                        "platform":  "Shopee",
-                        "category":  "Home \u0026 Living",
-                        "price":  666,
-                        "sale_price":  389,
-                        "discount_percentage":  42,
-                        "item_rating":  4.89,
-                        "affiliate_link":  "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1531248173%2F58260929980\u0026affiliate_id=18312290418\u0026sub_id=achadosdaguid",
-                        "image_link":  "https://cf.shopee.com.br/file/br-11134207-820ll-mp7s3lsdkuf726",
-                        "sent_at":  "2026-12-29T10:00:36.8049659-03:00",
-                        "publicado_em_br":  "29/12/2026 as 10:00",
-                        "publicado_hora":  "10:00",
-                        "ig_story_id":  "18130651924900690"
                     }
                 ],
     "top5_recentes":  [
