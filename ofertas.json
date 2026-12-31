@@ -5,10 +5,28 @@
     "instagram_url":  "https://instagram.com/achadosdaguid",
     "whatsapp_ativo":  false,
     "whatsapp_url":  "",
-    "atualizado_em":  "2026-12-31T14:00:48.7631305-03:00",
-    "atualizado_em_br":  "31/12/2026 as 14:00",
+    "atualizado_em":  "2026-12-31T16:00:57.3344062-03:00",
+    "atualizado_em_br":  "31/12/2026 as 16:00",
     "total":  15,
     "ofertas":  [
+                    {
+                        "numero":  60,
+                        "codigo":  "#60",
+                        "itemid":  "54604187127",
+                        "title":  "Astgn X Basike Fan de escritório portátil silencioso de 100 níveis",
+                        "platform":  "Shopee",
+                        "category":  "Mobile \u0026 Gadgets",
+                        "price":  200,
+                        "sale_price":  97.99,
+                        "discount_percentage":  51,
+                        "item_rating":  4.96,
+                        "affiliate_link":  "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F992612253%2F54604187127\u0026affiliate_id=18312290418\u0026sub_id=achadosdaguid",
+                        "image_link":  "https://cf.shopee.com.br/file/br-11134207-81ztc-mj5bgvbo6xoi82",
+                        "sent_at":  "2026-12-31T16:00:19.8603444-03:00",
+                        "publicado_em_br":  "31/12/2026 as 16:00",
+                        "publicado_hora":  "16:00",
+                        "ig_story_id":  "17924671044549124"
+                    },
                     {
                         "numero":  59,
                         "codigo":  "#59",
@@ -260,24 +278,6 @@
                         "publicado_em_br":  "29/12/2026 as 16:01",
                         "publicado_hora":  "16:01",
                         "ig_story_id":  "18106074140663064"
-                    },
-                    {
-                        "numero":  45,
-                        "codigo":  "#45",
-                        "itemid":  "23393402134",
-                        "title":  "Parafusadeira Furadeira Sem Fio A Bateria 25V Maleta De Ferramentas 2 Baterias",
-                        "platform":  "Shopee",
-                        "category":  "Home \u0026 Living",
-                        "price":  389.21,
-                        "sale_price":  287.11,
-                        "discount_percentage":  26,
-                        "item_rating":  4.77,
-                        "affiliate_link":  "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F356560587%2F23393402134\u0026affiliate_id=18312290418\u0026sub_id=achadosdaguid",
-                        "image_link":  "https://cf.shopee.com.br/file/br-11134207-7r98o-m4c9ql4qd29teb",
-                        "sent_at":  "2026-12-29T14:00:47.1408837-03:00",
-                        "publicado_em_br":  "29/12/2026 as 14:00",
-                        "publicado_hora":  "14:00",
-                        "ig_story_id":  "18198092332369003"
                     }
                 ],
     "top5_recentes":  [
