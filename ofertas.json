@@ -5,10 +5,28 @@
     "instagram_url":  "https://instagram.com/achadosdaguid",
     "whatsapp_ativo":  false,
     "whatsapp_url":  "",
-    "atualizado_em":  "2026-12-30T22:00:46.3359178-03:00",
-    "atualizado_em_br":  "30/12/2026 as 22:00",
+    "atualizado_em":  "2026-12-31T08:00:55.4411848-03:00",
+    "atualizado_em_br":  "31/12/2026 as 08:00",
     "total":  14,
     "ofertas":  [
+                    {
+                        "numero":  56,
+                        "codigo":  "#56",
+                        "itemid":  "22697299078",
+                        "title":  "Papel de Parede Adesivo Autocolante 3D Efeito Ripado Freixo Vínilico Sala Quarto 10m x 45cm",
+                        "platform":  "Shopee",
+                        "category":  "Home \u0026 Living",
+                        "price":  78.9,
+                        "sale_price":  34.98,
+                        "discount_percentage":  56,
+                        "item_rating":  4.88,
+                        "affiliate_link":  "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F354913181%2F22697299078\u0026affiliate_id=18312290418\u0026sub_id=achadosdaguid",
+                        "image_link":  "https://cf.shopee.com.br/file/br-11134207-81z1k-mgh1ttwbj0g07e",
+                        "sent_at":  "2026-12-31T08:00:13.9336454-03:00",
+                        "publicado_em_br":  "31/12/2026 as 08:00",
+                        "publicado_hora":  "08:00",
+                        "ig_story_id":  "17988797822904100"
+                    },
                     {
                         "numero":  55,
                         "codigo":  "#55",
@@ -242,24 +260,6 @@
                         "publicado_em_br":  "29/12/2026 as 10:00",
                         "publicado_hora":  "10:00",
                         "ig_story_id":  "18130651924900690"
-                    },
-                    {
-                        "numero":  42,
-                        "codigo":  "#42",
-                        "itemid":  "49115535156",
-                        "title":  "Kit Toalha Banho Camesa Ícone 2 Banho 2 Rosto 4 Peças 100% Algodão Alta Absorção 500g",
-                        "platform":  "Shopee",
-                        "category":  "Home \u0026 Living",
-                        "price":  450,
-                        "sale_price":  195.68,
-                        "discount_percentage":  57,
-                        "item_rating":  5,
-                        "affiliate_link":  "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F552896405%2F49115535156\u0026affiliate_id=18312290418\u0026sub_id=achadosdaguid",
-                        "image_link":  "https://cf.shopee.com.br/file/br-11134207-820ma-mrjdm4dven7qcb",
-                        "sent_at":  "2026-12-29T08:00:27.2168940-03:00",
-                        "publicado_em_br":  "29/12/2026 as 08:00",
-                        "publicado_hora":  "08:00",
-                        "ig_story_id":  "18130500397931824"
                     }
                 ],
     "top5_recentes":  [
