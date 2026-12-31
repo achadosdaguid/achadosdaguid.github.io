@@ -5,10 +5,28 @@
     "instagram_url":  "https://instagram.com/achadosdaguid",
     "whatsapp_ativo":  false,
     "whatsapp_url":  "",
-    "atualizado_em":  "2026-12-31T18:00:51.6121456-03:00",
-    "atualizado_em_br":  "31/12/2026 as 18:00",
+    "atualizado_em":  "2026-12-31T20:00:53.4682307-03:00",
+    "atualizado_em_br":  "31/12/2026 as 20:00",
     "total":  14,
     "ofertas":  [
+                    {
+                        "numero":  62,
+                        "codigo":  "#62",
+                        "itemid":  "26292436595",
+                        "title":  "Kit Cobre Leito Queen 3 Peças com Bordado Inglês Micro Percal Ultrassônico BF Colchões",
+                        "platform":  "Shopee",
+                        "category":  "Home \u0026 Living",
+                        "price":  384,
+                        "sale_price":  209.47,
+                        "discount_percentage":  45,
+                        "item_rating":  4.98,
+                        "affiliate_link":  "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1264071501%2F26292436595\u0026affiliate_id=18312290418\u0026sub_id=achadosdaguid",
+                        "image_link":  "https://cf.shopee.com.br/file/br-11134207-81ztc-mk2jem0tgpvkf3",
+                        "sent_at":  "2026-12-31T20:00:21.6179536-03:00",
+                        "publicado_em_br":  "31/12/2026 as 20:00",
+                        "publicado_hora":  "20:00",
+                        "ig_story_id":  "18161651197535217"
+                    },
                     {
                         "numero":  61,
                         "codigo":  "#61",
@@ -242,24 +260,6 @@
                         "publicado_em_br":  "30/12/2026 as 10:00",
                         "publicado_hora":  "10:00",
                         "ig_story_id":  "18063545624804100"
-                    },
-                    {
-                        "numero":  48,
-                        "codigo":  "#48",
-                        "itemid":  "21599552094",
-                        "title":  "Moedor/Moinho Café Elétrico Ajustável Bivolt (110/220V) B55 - Botini",
-                        "platform":  "Shopee",
-                        "category":  "Home Appliances",
-                        "price":  1528.42,
-                        "sale_price":  999.9,
-                        "discount_percentage":  35,
-                        "item_rating":  4.88,
-                        "affiliate_link":  "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F406223656%2F21599552094\u0026affiliate_id=18312290418\u0026sub_id=achadosdaguid",
-                        "image_link":  "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvgitmodd6of0",
-                        "sent_at":  "2026-12-29T20:00:22.0271540-03:00",
-                        "publicado_em_br":  "29/12/2026 as 20:00",
-                        "publicado_hora":  "20:00",
-                        "ig_story_id":  "17899422354437836"
                     }
                 ],
     "top5_recentes":  [
