@@ -5,10 +5,28 @@
     "instagram_url":  "https://instagram.com/achadosdaguid",
     "whatsapp_ativo":  false,
     "whatsapp_url":  "",
-    "atualizado_em":  "2027-01-01T10:01:03.4813400-03:00",
-    "atualizado_em_br":  "01/01/2027 as 10:01",
+    "atualizado_em":  "2027-01-01T12:00:59.6885405-03:00",
+    "atualizado_em_br":  "01/01/2027 as 12:00",
     "total":  16,
     "ofertas":  [
+                    {
+                        "numero":  66,
+                        "codigo":  "#66",
+                        "itemid":  "AMZ-GABRIELA-SABATINI-60ML",
+                        "title":  "Perfume Gabriela Sabatini EDT 60ml",
+                        "platform":  "Amazon",
+                        "category":  "Beleza \u003e Perfumaria",
+                        "price":  169,
+                        "sale_price":  83.27,
+                        "discount_percentage":  51,
+                        "item_rating":  4.6,
+                        "affiliate_link":  "https://link.amazon/B09418vfF",
+                        "image_link":  "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51UZdhsKyXL._AC_SL1000_.jpg",
+                        "sent_at":  "2027-01-01T12:00:12.8966084-03:00",
+                        "publicado_em_br":  "01/01/2027 as 12:00",
+                        "publicado_hora":  "12:00",
+                        "ig_story_id":  "17929404825530951"
+                    },
                     {
                         "numero":  65,
                         "codigo":  "#65",
@@ -278,24 +296,6 @@
                         "publicado_em_br":  "30/12/2026 as 14:00",
                         "publicado_hora":  "14:00",
                         "ig_story_id":  "18118918349229140"
-                    },
-                    {
-                        "numero":  50,
-                        "codigo":  "#50",
-                        "itemid":  "20198201440",
-                        "title":  "Impressora Térmica A4 Bobina Bluetooth Portátil Printer App Celular Recarregavel Usb Goldensky",
-                        "platform":  "Shopee",
-                        "category":  "Computers \u0026 Accessories",
-                        "price":  735.99,
-                        "sale_price":  369.89,
-                        "discount_percentage":  50,
-                        "item_rating":  4.94,
-                        "affiliate_link":  "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1496667000%2F20198201440\u0026affiliate_id=18312290418\u0026sub_id=achadosdaguid",
-                        "image_link":  "https://cf.shopee.com.br/file/br-11134207-820mf-mukwe45faps291",
-                        "sent_at":  "2026-12-30T12:00:14.2341048-03:00",
-                        "publicado_em_br":  "30/12/2026 as 12:00",
-                        "publicado_hora":  "12:00",
-                        "ig_story_id":  "18363695596172773"
                     }
                 ],
     "top5_recentes":  [
