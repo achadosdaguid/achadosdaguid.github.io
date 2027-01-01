@@ -5,10 +5,28 @@
     "instagram_url":  "https://instagram.com/achadosdaguid",
     "whatsapp_ativo":  false,
     "whatsapp_url":  "",
-    "atualizado_em":  "2027-01-01T16:00:58.2618241-03:00",
-    "atualizado_em_br":  "01/01/2027 as 16:00",
+    "atualizado_em":  "2027-01-01T18:00:55.1007589-03:00",
+    "atualizado_em_br":  "01/01/2027 as 18:00",
     "total":  16,
     "ofertas":  [
+                    {
+                        "numero":  69,
+                        "codigo":  "#69",
+                        "itemid":  "42926909814",
+                        "title":  "Defletor Para Ar Condicionado Ajustável Split 60cm a 103cm",
+                        "platform":  "Shopee",
+                        "category":  "Home Appliances",
+                        "price":  99.99,
+                        "sale_price":  34.99,
+                        "discount_percentage":  65,
+                        "item_rating":  4.58,
+                        "affiliate_link":  "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F408653169%2F42926909814\u0026affiliate_id=18312290418\u0026sub_id=achadosdaguid",
+                        "image_link":  "https://cf.shopee.com.br/file/br-11134207-820m1-mvyo8lh7r9j548",
+                        "sent_at":  "2027-01-01T18:00:12.6297538-03:00",
+                        "publicado_em_br":  "01/01/2027 as 18:00",
+                        "publicado_hora":  "18:00",
+                        "ig_story_id":  "18129395362905866"
+                    },
                     {
                         "numero":  68,
                         "codigo":  "#68",
@@ -278,24 +296,6 @@
                         "publicado_em_br":  "30/12/2026 as 20:01",
                         "publicado_hora":  "20:01",
                         "ig_story_id":  "18107609480455002"
-                    },
-                    {
-                        "numero":  53,
-                        "codigo":  "#53",
-                        "itemid":  "58217669269",
-                        "title":  "Tablet Hancdon S12 Plus 12.8\" 2.5K Android 15 16GB+512GB 10000mAh 24+48MP Estoque Brasil Kit Teclado Mouse Caneta",
-                        "platform":  "Shopee",
-                        "category":  "Mobile \u0026 Gadgets",
-                        "price":  2218,
-                        "sale_price":  1039,
-                        "discount_percentage":  53,
-                        "item_rating":  4.79,
-                        "affiliate_link":  "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1815920431%2F58217669269\u0026affiliate_id=18312290418\u0026sub_id=achadosdaguid",
-                        "image_link":  "https://cf.shopee.com.br/file/br-11134207-820lb-mvwy0vbkg35u28",
-                        "sent_at":  "2026-12-30T18:00:16.3033828-03:00",
-                        "publicado_em_br":  "30/12/2026 as 18:00",
-                        "publicado_hora":  "18:00",
-                        "ig_story_id":  "17908057836393026"
                     }
                 ],
     "top5_recentes":  [
