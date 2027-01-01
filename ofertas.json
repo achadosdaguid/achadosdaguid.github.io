@@ -5,10 +5,28 @@
     "instagram_url":  "https://instagram.com/achadosdaguid",
     "whatsapp_ativo":  false,
     "whatsapp_url":  "",
-    "atualizado_em":  "2027-01-01T14:01:20.5269187-03:00",
-    "atualizado_em_br":  "01/01/2027 as 14:01",
+    "atualizado_em":  "2027-01-01T16:00:58.2618241-03:00",
+    "atualizado_em_br":  "01/01/2027 as 16:00",
     "total":  16,
     "ofertas":  [
+                    {
+                        "numero":  68,
+                        "codigo":  "#68",
+                        "itemid":  "AMZ-SODASTREAM-GAIA-PRETA",
+                        "title":  "Máquina de Água com Gás SodaStream Gaia Preta",
+                        "platform":  "Amazon",
+                        "category":  "Casa e Cozinha \u003e Eletroportáteis",
+                        "price":  999,
+                        "sale_price":  559.9,
+                        "discount_percentage":  43,
+                        "item_rating":  4.8,
+                        "affiliate_link":  "https://link.amazon/B0fJkhO8t",
+                        "image_link":  "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71x2CCRx5fL._AC_SL1500_.jpg",
+                        "sent_at":  "2027-01-01T16:00:10.2465681-03:00",
+                        "publicado_em_br":  "01/01/2027 as 16:00",
+                        "publicado_hora":  "16:00",
+                        "ig_story_id":  "17950214601390897"
+                    },
                     {
                         "numero":  67,
                         "codigo":  "#67",
@@ -278,24 +296,6 @@
                         "publicado_em_br":  "30/12/2026 as 18:00",
                         "publicado_hora":  "18:00",
                         "ig_story_id":  "17908057836393026"
-                    },
-                    {
-                        "numero":  52,
-                        "codigo":  "#52",
-                        "itemid":  "44381955477",
-                        "title":  "Garrafa Esportiva Futebol Infantil Vácuo Dupla Parede Inox Ideal para Criança, Escola e Atividades Alça Portátil",
-                        "platform":  "Shopee",
-                        "category":  "Home \u0026 Living",
-                        "price":  99,
-                        "sale_price":  33.99,
-                        "discount_percentage":  66,
-                        "item_rating":  5,
-                        "affiliate_link":  "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1543737245%2F44381955477\u0026affiliate_id=18312290418\u0026sub_id=achadosdaguid",
-                        "image_link":  "https://cf.shopee.com.br/file/br-11134207-820lg-mvy0j2ytzabla8",
-                        "sent_at":  "2026-12-30T16:00:23.0926713-03:00",
-                        "publicado_em_br":  "30/12/2026 as 16:00",
-                        "publicado_hora":  "16:00",
-                        "ig_story_id":  "18074199473790062"
                     }
                 ],
     "top5_recentes":  [
