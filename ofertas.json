@@ -5,10 +5,28 @@
     "instagram_url":  "https://instagram.com/achadosdaguid",
     "whatsapp_ativo":  false,
     "whatsapp_url":  "",
-    "atualizado_em":  "2027-01-01T12:00:59.6885405-03:00",
-    "atualizado_em_br":  "01/01/2027 as 12:00",
+    "atualizado_em":  "2027-01-01T14:01:20.5269187-03:00",
+    "atualizado_em_br":  "01/01/2027 as 14:01",
     "total":  16,
     "ofertas":  [
+                    {
+                        "numero":  67,
+                        "codigo":  "#67",
+                        "itemid":  "23993089894",
+                        "title":  "Kit De Acessórios Banheiro Cabide Toalheiros Papeleira 15 Peças Yesop",
+                        "platform":  "Shopee",
+                        "category":  "Home \u0026 Living",
+                        "price":  249,
+                        "sale_price":  79.99,
+                        "discount_percentage":  68,
+                        "item_rating":  4.88,
+                        "affiliate_link":  "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F464586953%2F23993089894\u0026affiliate_id=18312290418\u0026sub_id=achadosdaguid",
+                        "image_link":  "https://cf.shopee.com.br/file/sg-11134201-7rd47-lx0zne85ifgq98",
+                        "sent_at":  "2027-01-01T14:00:36.5186934-03:00",
+                        "publicado_em_br":  "01/01/2027 as 14:00",
+                        "publicado_hora":  "14:00",
+                        "ig_story_id":  "18109617281426633"
+                    },
                     {
                         "numero":  66,
                         "codigo":  "#66",
@@ -278,24 +296,6 @@
                         "publicado_em_br":  "30/12/2026 as 16:00",
                         "publicado_hora":  "16:00",
                         "ig_story_id":  "18074199473790062"
-                    },
-                    {
-                        "numero":  51,
-                        "codigo":  "#51",
-                        "itemid":  "22293895199",
-                        "title":  "Ventilador de Parede Mallory Smart Control 140w Preto com Grafite",
-                        "platform":  "Shopee",
-                        "category":  "Home Appliances",
-                        "price":  399.9,
-                        "sale_price":  251.9,
-                        "discount_percentage":  37,
-                        "item_rating":  4.89,
-                        "affiliate_link":  "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F554629856%2F22293895199\u0026affiliate_id=18312290418\u0026sub_id=achadosdaguid",
-                        "image_link":  "https://cf.shopee.com.br/file/sg-11134201-7rent-m8504d1z6dhc0d",
-                        "sent_at":  "2026-12-30T14:00:13.3623852-03:00",
-                        "publicado_em_br":  "30/12/2026 as 14:00",
-                        "publicado_hora":  "14:00",
-                        "ig_story_id":  "18118918349229140"
                     }
                 ],
     "top5_recentes":  [
